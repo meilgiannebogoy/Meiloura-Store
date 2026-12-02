@@ -54,7 +54,6 @@
       cursor: pointer;
     }
 
-    /* Top Bar */
     .topbar {
       background-color: var(--rose);
       color: #ffffff;
@@ -65,7 +64,6 @@
       letter-spacing: 0.03em;
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -144,7 +142,6 @@
       color: var(--rose);
     }
 
-    /* Hero */
     .hero {
       max-width: 1120px;
       margin: 0 auto;
@@ -214,7 +211,6 @@
       color: var(--rose);
     }
 
-    /* Properly sized hero showcase card */
     .hero-card {
       background-color: var(--surface);
       border: 1px solid var(--border);
@@ -225,19 +221,17 @@
 
     .hero-frame {
       width: 100%;
-      max-height: 300px;
+      height: 280px;
       border-radius: 12px;
-      background: linear-gradient(135deg, var(--blush), #fffaf8);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      background-color: var(--blush);
       overflow: hidden;
-      padding: 24px;
     }
 
-    .hero-frame svg {
-      max-height: 220px;
-      width: auto;
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .hero-card-caption {
@@ -258,7 +252,6 @@
       font-weight: 600;
     }
 
-    /* Sections */
     section {
       max-width: 1120px;
       margin: 0 auto;
@@ -280,7 +273,6 @@
       font-size: 0.92rem;
     }
 
-    /* Products */
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -291,7 +283,7 @@
       background-color: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 20px;
+      padding: 18px;
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
@@ -300,11 +292,17 @@
     }
 
     .thumb {
-      height: 130px;
+      height: 180px;
       border-radius: 12px;
       background-color: var(--blush);
-      display: grid;
-      place-items: center;
+      overflow: hidden;
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
 
     .card h3 {
@@ -345,7 +343,6 @@
       color: #ffffff;
     }
 
-    /* About / Contact Strip */
     .info-box {
       background-color: var(--surface);
       border: 1px solid var(--border);
@@ -413,186 +410,4 @@
         display: none;
       }
     }
-  </style>
-</head>
-<body>
-
-  <div class="topbar">
-    New Collection &bull; Prices in PHP (&#8369;)
-  </div>
-
-  <header>
-    <div class="nav-wrap">
-      <a href="#" class="logo">
-        <span class="logo-badge" aria-hidden="true">M</span>
-        <span class="logo-text">Meiloura</span>
-      </a>
-
-      <ul class="nav-menu">
-        <li><a href="#">Home</a></li>
-        <li><a href="#products">Products &amp; Services</a></li>
-        <li><a href="#about">About Us</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <button class="cart-pill" id="cartBtn" type="button">
-        <span>Cart</span>
-        <span id="cartCount">(0)</span>
-      </button>
-    </div>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div>
-        <span class="hero-tag">Meiloura Hair Studio</span>
-        <h1>Effortless Beauty for Every Hair Day</h1>
-        <p>
-          Explore Meiloura's signature satin scrunchies, cellulose acetate claw clips, and bespoke bridal hair styling pieces crafted for comfort and hold.
-        </p>
-        <div class="btn-row">
-          <a href="#products" class="btn-main">Shop Collection</a>
-          <a href="#about" class="btn-ghost">Explore Meiloura</a>
-        </div>
-      </div>
-
-      <div class="hero-card">
-        <div class="hero-frame">
-          <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Meiloura Satin Bow and Claw Clip">
-            <circle cx="100" cy="90" r="76" fill="#F3DFE2" />
-            <path d="M100 84C76 52 40 52 38 76C36 100 74 100 100 84Z" fill="#B56572" />
-            <path d="M100 84C124 52 160 52 162 76C164 100 126 100 100 84Z" fill="#C97B87" />
-            <path d="M95 90L72 142L88 137L100 94Z" fill="#8F4753" />
-            <path d="M105 90L128 142L112 137L100 94Z" fill="#B56572" />
-            <rect x="91" y="76" width="18" height="18" rx="6" fill="#E6B8A2" />
-          </svg>
-        </div>
-        <div class="hero-card-caption">
-          <strong>Rosette Satin Bow Set</strong>
-          <span>&#8369;219</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="products">
-      <div class="section-title">
-        <h2>Products &amp; Services</h2>
-        <p>Thoughtful everyday pieces and gentle styling essentials.</p>
-      </div>
-
-      <div class="grid">
-        <article class="card">
-          <div>
-            <div class="thumb">
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
-                <path d="M18 44C14 30 20 14 32 14C44 14 50 30 46 44" stroke="#B56572" stroke-width="6" stroke-linecap="round"/>
-                <circle cx="22" cy="22" r="4" fill="#FFFFFF"/>
-                <circle cx="32" cy="16" r="4" fill="#FFFFFF"/>
-                <circle cx="42" cy="22" r="4" fill="#FFFFFF"/>
-              </svg>
-            </div>
-            <h3 style="margin-top: 12px;">Pearl Acetate Claw Clip</h3>
-            <p>Smooth grip claw clip with lustrous faux pearl accents.</p>
-          </div>
-          <div class="card-bottom">
-            <span class="price">&#8369;249</span>
-            <button class="add-btn" type="button" onclick="addItem('Pearl Acetate Claw Clip', 249)">Add to Cart</button>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="thumb">
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
-                <circle cx="32" cy="32" r="18" stroke="#B56572" stroke-width="10" stroke-dasharray="10 4"/>
-              </svg>
-            </div>
-            <h3 style="margin-top: 12px;">Satin Silk Scrunchie Trio</h3>
-            <p>Soft, crease-free scrunchies in blush, champagne, and cream.</p>
-          </div>
-          <div class="card-bottom">
-            <span class="price">&#8369;299</span>
-            <button class="add-btn" type="button" onclick="addItem('Satin Silk Scrunchie Trio', 299)">Add to Cart</button>
-          </div>
-        </article>
-
-        <article class="card">
-          <div>
-            <div class="thumb">
-              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
-                <path d="M32 30C20 18 8 20 10 32C12 42 24 38 32 30Z" fill="#B56572"/>
-                <path d="M32 30C44 18 56 20 54 32C52 42 40 38 32 30Z" fill="#C97B87"/>
-                <circle cx="32" cy="30" r="5" fill="#E6B8A2"/>
-              </svg>
-            </div>
-            <h3 style="margin-top: 12px;">Bridal Ribbon Barrette</h3>
-            <p>Delicate satin bow clip for events, photoshoots, and daily wear.</p>
-          </div>
-          <div class="card-bottom">
-            <span class="price">&#8369;219</span>
-            <button class="add-btn" type="button" onclick="addItem('Bridal Ribbon Barrette', 219)">Add to Cart</button>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="info-box">
-        <div class="info-item">
-          <h3>About Us</h3>
-          <p>Meiloura creates hair accessories focused on gentle hold, lightweight comfort, and timeless feminine style.</p>
-        </div>
-        <div class="info-item" id="contact">
-          <h3>Contact</h3>
-          <p>Questions about orders or custom bundle sets? Reach out at <strong>hello@meiloura.store</strong>.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    &copy; 2026 Meiloura. All rights reserved.
-  </footer>
-
-  <div class="notice" id="notice"></div>
-
-  <script>
-    let count = 0;
-    let total = 0;
-    const countEl = document.getElementById("cartCount");
-    const noticeEl = document.getElementById("notice");
-
-    function showNotice(text) {
-      noticeEl.textContent = text;
-      noticeEl.classList.add("show");
-      clearTimeout(window.noticeTimer);
-      window.noticeTimer = setTimeout(() => {
-        noticeEl.classList.remove("show");
-      }, 2200);
-    }
-
-    function addItem(name, price) {
-      count += 1;
-      total += price;
-      countEl.textContent = `(${count})`;
-      showNotice(`${name} added — Total: ₱${total.toLocaleString()}`);
-    }
-
-    document.getElementById("cartBtn").addEventListener("click", () => {
-      if (count === 0) {
-        showNotice("Your cart is empty.");
-      } else {
-        showNotice(`${count} item(s) in cart — Subtotal: ₱${total.toLocaleString()}`);
-      }
-    });
-  </script>
-</body>
-</html>
-
-
-
-
-
-
-
-
+  </style
