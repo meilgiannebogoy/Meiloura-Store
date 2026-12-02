@@ -3,27 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Meiloura | Aesthetic Hair Accessories</title>
+  <title>Meiloura | Hair Accessories &amp; Styling</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg-cream: #fdf8f5;
-      --bg-blush: #f7ebe6;
-      --card-white: #ffffff;
-      --rose-primary: #b86b77;
-      --rose-dark: #944e59;
-      --rose-light: #f3dfe2;
-      --gold-accent: #c8a27a;
-      --text-main: #2d2325;
-      --text-muted: #6e5d60;
-      --border-soft: #ead8d3;
-      --shadow-soft: 0 10px 30px rgba(45, 35, 37, 0.06);
-      --shadow-hover: 0 16px 36px rgba(184, 107, 119, 0.14);
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --radius-pill: 999px;
+      --bg: #fcf7f4;
+      --surface: #ffffff;
+      --blush: #f6e7e2;
+      --rose: #b56572;
+      --rose-dark: #8f4753;
+      --text: #2b2123;
+      --muted: #6b5a5e;
+      --border: #ead7d2;
+      --radius: 18px;
+      --shadow: 0 10px 28px rgba(43, 33, 35, 0.06);
     }
 
     * {
@@ -37,636 +32,384 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-cream);
-      color: var(--text-main);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
       line-height: 1.6;
-      overflow-x: hidden;
     }
 
-    h1, h2, h3, .brand-font {
+    h1, h2, h3, .logo-text {
       font-family: 'Cormorant Garamond', Georgia, serif;
     }
 
     a {
-      text-decoration: none;
       color: inherit;
+      text-decoration: none;
     }
 
     button {
       font-family: inherit;
-      cursor: pointer;
       border: none;
       background: none;
+      cursor: pointer;
     }
 
-    /* Announcement Bar */
-    .announcement-bar {
-      background-color: var(--rose-primary);
+    /* Top Bar */
+    .topbar {
+      background-color: var(--rose);
       color: #ffffff;
       text-align: center;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 500;
-      letter-spacing: 0.04em;
-      padding: 9px 16px;
+      padding: 8px 16px;
+      letter-spacing: 0.03em;
     }
 
-    /* Header & Navbar */
+    /* Header */
     header {
       position: sticky;
       top: 0;
-      z-index: 100;
-      background: rgba(253, 248, 245, 0.9);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border-soft);
+      z-index: 50;
+      background: rgba(252, 247, 244, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
     }
 
-    .nav-container {
-      max-width: 1180px;
+    .nav-wrap {
+      max-width: 1120px;
       margin: 0 auto;
-      padding: 16px 24px;
+      padding: 14px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
-    }
-
-    .brand-logo {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 1.75rem;
-      font-weight: 700;
-      color: var(--text-main);
-      letter-spacing: 0.02em;
-    }
-
-    .brand-mark {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background: linear-gradient(135deg, var(--rose-primary), var(--gold-accent));
-      display: grid;
-      place-items: center;
-      color: #fff;
-      box-shadow: 0 4px 12px rgba(184, 107, 119, 0.25);
-    }
-
-    .nav-links {
-      display: flex;
-      gap: 32px;
-      list-style: none;
-      font-size: 0.95rem;
-      font-weight: 500;
-      color: var(--text-muted);
-    }
-
-    .nav-links a:hover {
-      color: var(--rose-primary);
-    }
-
-    .cart-btn {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      padding: 10px 18px;
-      border-radius: var(--radius-pill);
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--text-main);
-      transition: all 0.2s ease;
-    }
-
-    .cart-btn:hover {
-      border-color: var(--rose-primary);
-      color: var(--rose-primary);
-    }
-
-    .cart-badge {
-      background-color: var(--rose-primary);
-      color: #fff;
-      font-size: 0.75rem;
-      font-weight: 700;
-      min-width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      display: inline-grid;
-      place-items: center;
-      padding: 0 5px;
-    }
-
-    /* Hero Section */
-    .hero {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 64px 24px 72px;
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      align-items: center;
-      gap: 48px;
-    }
-
-    .hero-eyebrow {
-      display: inline-block;
-      background-color: var(--rose-light);
-      color: var(--rose-dark);
-      font-size: 0.8rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      margin-bottom: 18px;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.6rem, 5vw, 4rem);
-      line-height: 1.1;
-      font-weight: 700;
-      color: var(--text-main);
-      margin-bottom: 20px;
-    }
-
-    .hero h1 span {
-      color: var(--rose-primary);
-      font-style: italic;
-    }
-
-    .hero p {
-      font-size: 1.05rem;
-      color: var(--text-muted);
-      max-width: 500px;
-      margin-bottom: 32px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-    }
-
-    .btn-primary {
-      background-color: var(--rose-primary);
-      color: #ffffff;
-      padding: 14px 28px;
-      border-radius: var(--radius-pill);
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: transform 0.2s ease, background-color 0.2s ease;
-      box-shadow: 0 8px 20px rgba(184, 107, 119, 0.25);
-    }
-
-    .btn-primary:hover {
-      background-color: var(--rose-dark);
-      transform: translateY(-2px);
-    }
-
-    .btn-secondary {
-      background-color: var(--card-white);
-      color: var(--text-main);
-      border: 1px solid var(--border-soft);
-      padding: 14px 28px;
-      border-radius: var(--radius-pill);
-      font-weight: 600;
-      font-size: 0.95rem;
-      transition: border-color 0.2s ease, color 0.2s ease;
-    }
-
-    .btn-secondary:hover {
-      border-color: var(--rose-primary);
-      color: var(--rose-primary);
-    }
-
-    .hero-showcase {
-      background: linear-gradient(145deg, var(--bg-blush), #fff9f7);
-      border: 1px solid var(--border-soft);
-      border-radius: 32px;
-      padding: 36px;
-      box-shadow: var(--shadow-soft);
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-    }
-
-    .showcase-art {
-      width: 240px;
-      height: 240px;
-      margin-bottom: 16px;
-    }
-
-    .showcase-caption {
-      font-family: 'Cormorant Garamond', serif;
-      font-size: 1.4rem;
-      font-weight: 600;
-      color: var(--text-main);
-    }
-
-    .showcase-sub {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    /* Section Shared */
-    section {
-      max-width: 1180px;
-      margin: 0 auto;
-      padding: 56px 24px;
-    }
-
-    .section-header {
-      text-align: center;
-      margin-bottom: 36px;
-    }
-
-    .section-header h2 {
-      font-size: 2.4rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .section-header p {
-      color: var(--text-muted);
-      font-size: 0.98rem;
-    }
-
-    /* Filter Pills */
-    .filter-bar {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 36px;
-    }
-
-    .filter-btn {
-      padding: 9px 20px;
-      border-radius: var(--radius-pill);
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      color: var(--text-muted);
-      font-size: 0.88rem;
-      font-weight: 600;
-      transition: all 0.2s ease;
-    }
-
-    .filter-btn.active,
-    .filter-btn:hover {
-      background-color: var(--rose-primary);
-      border-color: var(--rose-primary);
-      color: #ffffff;
-    }
-
-    /* Product Grid */
-    .product-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 26px;
-    }
-
-    .product-card {
-      background-color: var(--card-white);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      box-shadow: var(--shadow-soft);
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .product-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow-hover);
-    }
-
-    .product-visual {
-      height: 210px;
-      background: linear-gradient(180deg, var(--bg-blush) 0%, #fcf4f1 100%);
-      display: grid;
-      place-items: center;
-      position: relative;
-      padding: 20px;
-    }
-
-    .product-tag {
-      position: absolute;
-      top: 14px;
-      left: 14px;
-      background-color: #ffffff;
-      color: var(--rose-dark);
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 4px 10px;
-      border-radius: var(--radius-pill);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-    }
-
-    .product-info {
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      flex-grow: 1;
-    }
-
-    .product-category {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--rose-primary);
-      font-weight: 600;
-      margin-bottom: 4px;
-    }
-
-    .product-title {
-      font-size: 1.35rem;
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .product-desc {
-      font-size: 0.86rem;
-      color: var(--text-muted);
-      margin-bottom: 18px;
-      flex-grow: 1;
-    }
-
-    .product-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 14px;
-      border-top: 1px solid var(--border-soft);
-    }
-
-    .product-price {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--text-main);
-    }
-
-    .add-btn {
-      background-color: var(--rose-light);
-      color: var(--rose-dark);
-      padding: 8px 16px;
-      border-radius: var(--radius-pill);
-      font-size: 0.85rem;
-      font-weight: 600;
-      transition: all 0.2s ease;
-    }
-
-    .add-btn:hover {
-      background-color: var(--rose-primary);
-      color: #ffffff;
-    }
-
-    /* Perks / About Banner */
-    .perks-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 24px;
-      background-color: var(--bg-blush);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-lg);
-      padding: 36px;
-    }
-
-    .perk-item {
-      text-align: center;
-      padding: 10px;
-    }
-
-    .perk-icon {
-      width: 48px;
-      height: 48px;
-      margin: 0 auto 14px;
-      background-color: #ffffff;
-      color: var(--rose-primary);
-      border-radius: 50%;
-      display: grid;
-      place-items: center;
-      font-size: 1.3rem;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .perk-item h3 {
-      font-size: 1.35rem;
-      margin-bottom: 6px;
-    }
-
-    .perk-item p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    /* Footer */
-    footer {
-      background-color: #261d1f;
-      color: #f3e8ea;
-      margin-top: 48px;
-      padding: 48px 24px 28px;
-    }
-
-    .footer-inner {
-      max-width: 1180px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 32px;
-      padding-bottom: 32px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .footer-brand h3 {
-      font-size: 1.8rem;
-      color: #ffffff;
-      margin-bottom: 8px;
-    }
-
-    .footer-brand p {
-      font-size: 0.9rem;
-      color: #cbb8bc;
-      max-width: 340px;
-    }
-
-    .footer-bottom {
-      max-width: 1180px;
-      margin: 20px auto 0;
-      text-align: center;
-      font-size: 0.82rem;
-      color: #a89398;
-    }
-
-    /* Cart Drawer */
-    .cart-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(45, 35, 37, 0.45);
-      opacity: 0;
-      pointer-events: none;
-      transition: opacity 0.25s ease;
-      z-index: 200;
-    }
-
-    .cart-overlay.open {
-      opacity: 1;
-      pointer-events: auto;
-    }
-
-    .cart-drawer {
-      position: fixed;
-      top: 0;
-      right: 0;
-      width: 100%;
-      max-width: 400px;
-      height: 100vh;
-      background-color: var(--card-white);
-      z-index: 201;
-      transform: translateX(100%);
-      transition: transform 0.3s ease;
-      display: flex;
-      flex-direction: column;
-      box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
-    }
-
-    .cart-drawer.open {
-      transform: translateX(0);
-    }
-
-    .cart-header {
-      padding: 20px 24px;
-      border-bottom: 1px solid var(--border-soft);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .cart-header h3 {
-      font-size: 1.6rem;
-    }
-
-    .close-cart {
-      font-size: 1.5rem;
-      color: var(--text-muted);
-      padding: 4px 10px;
-    }
-
-    .cart-items {
-      flex-grow: 1;
-      overflow-y: auto;
-      padding: 20px 24px;
-      display: flex;
-      flex-direction: column;
       gap: 16px;
     }
 
-    .cart-item {
-      display: flex;
+    .logo {
+      display: inline-flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--border-soft);
+      gap: 10px;
+      flex-shrink: 0;
     }
 
-    .cart-item-info h4 {
-      font-size: 0.95rem;
-      font-weight: 600;
-    }
-
-    .cart-item-info span {
-      font-size: 0.85rem;
-      color: var(--rose-primary);
-      font-weight: 600;
-    }
-
-    .qty-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .qty-btn {
-      width: 26px;
-      height: 26px;
+    .logo-badge {
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
-      border: 1px solid var(--border-soft);
+      background: linear-gradient(135deg, var(--rose), #d29b7b);
+      color: #ffffff;
       display: grid;
       place-items: center;
-      font-weight: 600;
-    }
-
-    .cart-footer {
-      padding: 20px 24px;
-      border-top: 1px solid var(--border-soft);
-      background-color: var(--bg-cream);
-    }
-
-    .cart-total-row {
-      display: flex;
-      justify-content: space-between;
       font-weight: 700;
-      font-size: 1.1rem;
-      margin-bottom: 16px;
+      font-size: 1rem;
     }
 
-    .checkout-btn {
-      width: 100%;
-      background-color: var(--rose-primary);
-      color: #ffffff;
-      padding: 14px;
-      border-radius: var(--radius-pill);
+    .logo-text {
+      font-size: 1.65rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .nav-menu a:hover {
+      color: var(--rose);
+    }
+
+    .cart-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
       font-weight: 600;
-      font-size: 0.95rem;
+      color: var(--text);
+      flex-shrink: 0;
+      transition: border-color 0.2s ease, color 0.2s ease;
     }
 
-    .checkout-btn:hover {
+    .cart-pill:hover {
+      border-color: var(--rose);
+      color: var(--rose);
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 48px 24px 56px;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--rose-dark);
+      background-color: var(--blush);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.3rem, 4.2vw, 3.4rem);
+      line-height: 1.12;
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      max-width: 480px;
+      margin-bottom: 24px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-main {
+      background-color: var(--rose);
+      color: #ffffff;
+      padding: 12px 24px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease;
+    }
+
+    .btn-main:hover {
       background-color: var(--rose-dark);
     }
 
-    /* Toast */
-    .toast {
-      position: fixed;
-      bottom: 24px;
-      left: 50%;
-      transform: translateX(-50%) translateY(80px);
-      background-color: var(--text-main);
-      color: #ffffff;
-      padding: 12px 24px;
-      border-radius: var(--radius-pill);
+    .btn-ghost {
+      background-color: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--rose);
+      color: var(--rose);
+    }
+
+    /* Properly sized hero showcase card */
+    .hero-card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero-frame {
+      width: 100%;
+      max-height: 300px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--blush), #fffaf8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: 24px;
+    }
+
+    .hero-frame svg {
+      max-height: 220px;
+      width: auto;
+    }
+
+    .hero-card-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 12px;
       font-size: 0.88rem;
-      font-weight: 500;
+    }
+
+    .hero-card-caption strong {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+    }
+
+    .hero-card-caption span {
+      color: var(--rose);
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 44px 24px;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .section-title h2 {
+      font-size: 2.1rem;
+      margin-bottom: 6px;
+    }
+
+    .section-title p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Products */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .thumb {
+      height: 130px;
+      border-radius: 12px;
+      background-color: var(--blush);
+      display: grid;
+      place-items: center;
+    }
+
+    .card h3 {
+      font-size: 1.35rem;
+      margin-bottom: 4px;
+    }
+
+    .card p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .card-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .price {
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .add-btn {
+      background-color: var(--blush);
+      color: var(--rose-dark);
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .add-btn:hover {
+      background-color: var(--rose);
+      color: #ffffff;
+    }
+
+    /* About / Contact Strip */
+    .info-box {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .info-item h3 {
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+    }
+
+    .info-item p {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 20px 36px;
+      color: var(--muted);
+      font-size: 0.84rem;
+      border-top: 1px solid var(--border);
+      margin-top: 24px;
+    }
+
+    .notice {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: var(--text);
+      color: #ffffff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.84rem;
       opacity: 0;
-      transition: all 0.3s ease;
-      z-index: 300;
+      transform: translateY(12px);
+      transition: all 0.25s ease;
+      pointer-events: none;
     }
 
-    .toast.show {
-      transform: translateX(-50%) translateY(0);
+    .notice.show {
       opacity: 1;
+      transform: translateY(0);
     }
 
-    @media (max-width: 860px) {
+    @media (max-width: 820px) {
       .hero {
         grid-template-columns: 1fr;
-        text-align: center;
-        padding-top: 40px;
+        padding-top: 32px;
       }
 
-      .hero p {
-        margin-left: auto;
-        margin-right: auto;
+      .nav-menu {
+        gap: 14px;
+        font-size: 0.82rem;
       }
+    }
 
-      .hero-actions {
-        justify-content: center;
-      }
-
-      .nav-links {
+    @media (max-width: 600px) {
+      .nav-menu {
         display: none;
       }
     }
@@ -674,188 +417,182 @@
 </head>
 <body>
 
-  <div class="announcement-bar">
-    Free nationwide shipping on orders over &#8369;999 &bull; Handcrafted everyday hair essentials
+  <div class="topbar">
+    New Collection &bull; Prices in PHP (&#8369;)
   </div>
 
   <header>
-    <div class="nav-container">
-      <a href="#" class="brand-logo">
-        <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M12 12c-3-4-8-5-9-1s3 7 9 3c6 4 10 1 9-3s-6-3-9 1z" />
-            <path d="M12 14l-3 7M12 14l3 7" />
-          </svg>
-        </span>
-        <span class="brand-font">Meiloura</span>
+    <div class="nav-wrap">
+      <a href="#" class="logo">
+        <span class="logo-badge" aria-hidden="true">M</span>
+        <span class="logo-text">Meiloura</span>
       </a>
 
-      <ul class="nav-links">
-        <li><a href="#collection">Shop All</a></li>
-        <li><a href="#bestsellers">Bestsellers</a></li>
-        <li><a href="#why-meiloura">Our Promise</a></li>
+      <ul class="nav-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Products &amp; Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
 
-      <button class="cart-btn" id="openCartBtn" aria-label="Open shopping bag">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <path d="M6 7h12l1 13H5L6 7z" />
-          <path d="M9 7V5a3 3 0 0 1 6 0v2" />
-        </svg>
-        <span>Bag</span>
-        <span class="cart-badge" id="cartCount">0</span>
+      <button class="cart-pill" id="cartBtn" type="button">
+        <span>Cart</span>
+        <span id="cartCount">(0)</span>
       </button>
     </div>
   </header>
 
   <main>
-    <!-- Hero Section -->
     <section class="hero">
       <div>
-        <span class="hero-eyebrow">New Season Collection</span>
-        <h1>Effortless <span>Elegance</span> for Every Strand</h1>
+        <span class="hero-tag">Meiloura Hair Studio</span>
+        <h1>Effortless Beauty for Every Hair Day</h1>
         <p>
-          Discover crease-free mulberry silk scrunchies, pearl-inlaid claw clips, and satin bows designed to hold your hair gently all day.
+          Explore Meiloura's signature satin scrunchies, cellulose acetate claw clips, and bespoke bridal hair styling pieces crafted for comfort and hold.
         </p>
-        <div class="hero-actions">
-          <a href="#collection" class="btn-primary">Shop Collection</a>
-          <a href="#why-meiloura" class="btn-secondary">Explore Quality</a>
+        <div class="btn-row">
+          <a href="#products" class="btn-main">Shop Collection</a>
+          <a href="#about" class="btn-ghost">Explore Meiloura</a>
         </div>
       </div>
 
-      <div class="hero-showcase">
-        <svg class="showcase-art" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="110" cy="110" r="95" fill="#F3DFE2" />
-          <!-- Stylized Silk Bow Illustration -->
-          <path d="M110 105C82 68 38 66 36 96C34 124 78 126 110 105Z" fill="#B86B77" />
-          <path d="M110 105C138 68 182 66 184 96C186 124 142 126 110 105Z" fill="#C97B87" />
-          <path d="M104 112L74 176L94 170L110 116Z" fill="#944E59" />
-          <path d="M116 112L146 176L126 170L110 116Z" fill="#B86B77" />
-          <rect x="99" y="95" width="22" height="22" rx="8" fill="#E6B8A2" />
-          <circle cx="110" cy="106" r="5" fill="#FFFDFC" />
-        </svg>
-        <div class="showcase-caption">The Rosette Satin Bow</div>
-        <div class="showcase-sub">Signature Soft-Hold French Barrette</div>
+      <div class="hero-card">
+        <div class="hero-frame">
+          <svg viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Meiloura Satin Bow and Claw Clip">
+            <circle cx="100" cy="90" r="76" fill="#F3DFE2" />
+            <path d="M100 84C76 52 40 52 38 76C36 100 74 100 100 84Z" fill="#B56572" />
+            <path d="M100 84C124 52 160 52 162 76C164 100 126 100 100 84Z" fill="#C97B87" />
+            <path d="M95 90L72 142L88 137L100 94Z" fill="#8F4753" />
+            <path d="M105 90L128 142L112 137L100 94Z" fill="#B56572" />
+            <rect x="91" y="76" width="18" height="18" rx="6" fill="#E6B8A2" />
+          </svg>
+        </div>
+        <div class="hero-card-caption">
+          <strong>Rosette Satin Bow Set</strong>
+          <span>&#8369;219</span>
+        </div>
       </div>
     </section>
 
-    <!-- Product Collection -->
-    <section id="collection">
-      <div class="section-header" id="bestsellers">
-        <h2>Curated Hair Pieces</h2>
-        <p>Filter by style to find your next everyday favorite.</p>
+    <section id="products">
+      <div class="section-title">
+        <h2>Products &amp; Services</h2>
+        <p>Thoughtful everyday pieces and gentle styling essentials.</p>
       </div>
 
-      <div class="filter-bar" role="tablist">
-        <button class="filter-btn active" data-filter="all">All Pieces</button>
-        <button class="filter-btn" data-filter="claw-clips">Claw Clips</button>
-        <button class="filter-btn" data-filter="scrunchies">Silk Scrunchies</button>
-        <button class="filter-btn" data-filter="bows">Satin Bows</button>
-        <button class="filter-btn" data-filter="headbands">Headbands</button>
-      </div>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <div class="thumb">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <path d="M18 44C14 30 20 14 32 14C44 14 50 30 46 44" stroke="#B56572" stroke-width="6" stroke-linecap="round"/>
+                <circle cx="22" cy="22" r="4" fill="#FFFFFF"/>
+                <circle cx="32" cy="16" r="4" fill="#FFFFFF"/>
+                <circle cx="42" cy="22" r="4" fill="#FFFFFF"/>
+              </svg>
+            </div>
+            <h3 style="margin-top: 12px;">Pearl Acetate Claw Clip</h3>
+            <p>Smooth grip claw clip with lustrous faux pearl accents.</p>
+          </div>
+          <div class="card-bottom">
+            <span class="price">&#8369;249</span>
+            <button class="add-btn" type="button" onclick="addItem('Pearl Acetate Claw Clip', 249)">Add to Cart</button>
+          </div>
+        </article>
 
-      <div class="product-grid" id="productGrid"></div>
+        <article class="card">
+          <div>
+            <div class="thumb">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="32" r="18" stroke="#B56572" stroke-width="10" stroke-dasharray="10 4"/>
+              </svg>
+            </div>
+            <h3 style="margin-top: 12px;">Satin Silk Scrunchie Trio</h3>
+            <p>Soft, crease-free scrunchies in blush, champagne, and cream.</p>
+          </div>
+          <div class="card-bottom">
+            <span class="price">&#8369;299</span>
+            <button class="add-btn" type="button" onclick="addItem('Satin Silk Scrunchie Trio', 299)">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="thumb">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <path d="M32 30C20 18 8 20 10 32C12 42 24 38 32 30Z" fill="#B56572"/>
+                <path d="M32 30C44 18 56 20 54 32C52 42 40 38 32 30Z" fill="#C97B87"/>
+                <circle cx="32" cy="30" r="5" fill="#E6B8A2"/>
+              </svg>
+            </div>
+            <h3 style="margin-top: 12px;">Bridal Ribbon Barrette</h3>
+            <p>Delicate satin bow clip for events, photoshoots, and daily wear.</p>
+          </div>
+          <div class="card-bottom">
+            <span class="price">&#8369;219</span>
+            <button class="add-btn" type="button" onclick="addItem('Bridal Ribbon Barrette', 219)">Add to Cart</button>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- Brand Perks -->
-    <section id="why-meiloura">
-      <div class="perks-grid">
-        <div class="perk-item">
-          <div class="perk-icon">&#10024;</div>
-          <h3>Zero-Crease Hold</h3>
-          <p>Smooth acetate and pure satin protect strands from breakage and tension headaches.</p>
+    <section id="about">
+      <div class="info-box">
+        <div class="info-item">
+          <h3>About Us</h3>
+          <p>Meiloura creates hair accessories focused on gentle hold, lightweight comfort, and timeless feminine style.</p>
         </div>
-        <div class="perk-item">
-          <div class="perk-icon">&#127800;</div>
-          <h3>All-Day Comfort</h3>
-          <p>Lightweight spring clasps engineered to stay secure on both fine and thick hair.</p>
-        </div>
-        <div class="perk-item">
-          <div class="perk-icon">&#127873;</div>
-          <h3>Gift-Ready Packaging</h3>
-          <p>Every Meiloura order arrives tucked inside a reusable blush keepsake pouch.</p>
+        <div class="info-item" id="contact">
+          <h3>Contact</h3>
+          <p>Questions about orders or custom bundle sets? Reach out at <strong>hello@meiloura.store</strong>.</p>
         </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <h3 class="brand-font">Meiloura</h3>
-        <p>Thoughtfully designed hair accessories crafted to elevate effortless daily styling.</p>
-      </div>
-      <div>
-        <strong>Customer Care</strong>
-        <p style="font-size: 0.88rem; color: #cbb8bc; margin-top: 6px;">
-          hello@meiloura.store<br />
-          Mon &ndash; Sat, 9:00 AM &ndash; 6:00 PM
-        </p>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      &copy; 2026 Meiloura Hair Accessories. All rights reserved.
-    </div>
+    &copy; 2026 Meiloura. All rights reserved.
   </footer>
 
-  <!-- Shopping Bag Drawer -->
-  <div class="cart-overlay" id="cartOverlay"></div>
-  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
-    <div class="cart-header">
-      <h3 class="brand-font">Your Bag</h3>
-      <button class="close-cart" id="closeCartBtn" aria-label="Close bag">&times;</button>
-    </div>
-    <div class="cart-items" id="cartItems">
-      <p style="color: var(--text-muted); text-align: center; margin-top: 40px;">Your bag is currently empty.</p>
-    </div>
-    <div class="cart-footer">
-      <div class="cart-total-row">
-        <span>Subtotal</span>
-        <span id="cartTotal">&#8369;0</span>
-      </div>
-      <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
-    </div>
-  </aside>
-
-  <div class="toast" id="toast">Added to your bag</div>
+  <div class="notice" id="notice"></div>
 
   <script>
-    const products = [
-      {
-        id: 1,
-        name: "Pearl Blossom Claw Clip",
-        category: "claw-clips",
-        categoryLabel: "Claw Clips",
-        price: 249,
-        tag: "Bestseller",
-        desc: "Cellulose acetate floral claw clip inlaid with lustrous faux pearls.",
-        svg: `<svg width="120" height="120" viewBox="0 0 120 120" fill="none">
-          <path d="M35 82C26 60 36 32 60 32C84 32 94 60 85 82" stroke="#B86B77" stroke-width="10" stroke-linecap="round"/>
-          <path d="M44 82V56M60 82V50M76 82V56" stroke="#944E59" stroke-width="6" stroke-linecap="round"/>
-          <circle cx="42" cy="44" r="6" fill="#FFFDFC"/>
-          <circle cx="60" cy="34" r="7" fill="#FFFDFC"/>
-          <circle cx="78" cy="44" r="6" fill="#FFFDFC"/>
-        </svg>`
-      },
-      {
-        id: 2,
-        name: "Blush Mulberry Scrunchie Set",
-        category: "scrunchies",
-        categoryLabel: "Silk Scrunchies",
-        price: 299,
-        tag: "Set of 3",
-        desc: "100% pure mulberry silk scrunchies in rosewater, champagne, and ivory.",
-        svg: `<svg width="120" height="120" viewBox="0 0 120 120" fill="none">
-          <circle cx="60" cy="60" r="34" stroke="#D998A3" stroke-width="18" stroke-dasharray="14 6"/>
-          <circle cx="60" cy="60" r="34" stroke="#B86B77" stroke-width="10" opacity="0.65"/>
-        </svg>`
-      },
-      {
-        id: 3,
-        name: "Rosette Long-Tail Satin Bow",
-        category: "bows",
-        categoryLabel: "Satin Bows",
-        price: 219,
-        tag: "New",
-        desc: "Soft-draping bridal satin ribbon bow with a sturdy French barrette clasp.",
-        svg: `<svg width="120" height="120" viewBox="0 0 120 120" fill="none">
-          <path d="M60 54C42 32 18 32 18 50C18 66 42 66
+    let count = 0;
+    let total = 0;
+    const countEl = document.getElementById("cartCount");
+    const noticeEl = document.getElementById("notice");
+
+    function showNotice(text) {
+      noticeEl.textContent = text;
+      noticeEl.classList.add("show");
+      clearTimeout(window.noticeTimer);
+      window.noticeTimer = setTimeout(() => {
+        noticeEl.classList.remove("show");
+      }, 2200);
+    }
+
+    function addItem(name, price) {
+      count += 1;
+      total += price;
+      countEl.textContent = `(${count})`;
+      showNotice(`${name} added — Total: ₱${total.toLocaleString()}`);
+    }
+
+    document.getElementById("cartBtn").addEventListener("click", () => {
+      if (count === 0) {
+        showNotice("Your cart is empty.");
+      } else {
+        showNotice(`${count} item(s) in cart — Subtotal: ₱${total.toLocaleString()}`);
+      }
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
