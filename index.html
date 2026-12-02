@@ -42,7 +42,7 @@
       padding: 14px 24px;
       position: sticky;
       top: 0;
-      z-index: 20;
+      z-index: 30;
     }
 
     .nav-inner {
@@ -403,7 +403,6 @@
         <img
           src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRPTJWyLYp7_0eeoIgxLXAZYdxqml-pt1e99VPok8UI_IMPPq4cJDprcTce1xFY9t2Drr_CBSaqKOgn7xo"
           alt="Silk hair scrunchies on blush fabric"
-          onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22220%22><rect width=%22400%22 height=%22220%22 fill=%22%23f7e7e2%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%238f3f4e%22 font-family=%22sans-serif%22 font-size=%2218%22>Meiloura Silk Scrunchies</text></svg>';"
         />
         <div class="hero-caption">Featured: Satin Silk Scrunchie Trio &bull; &#8369;299</div>
       </div>
@@ -417,9 +416,8 @@
         <article class="product-card">
           <div>
             <img
-              src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSIFymCnX4cwa40Fkl6UuBtBZYJCkndKWSnStCHp4V3hE10p3SO0XQfoCZjVY0qXLyLdC-NwrJGapY07Kw"
+              src="https://down-ph.img.susercontent.com/file/9f264bd0e236cff3c07da9bad0056b05"
               alt="Pearl Acetate Claw Clip"
-              onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22180%22><rect width=%22300%22 height=%22180%22 fill=%22%23f7e7e2%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%238f3f4e%22 font-family=%22sans-serif%22 font-size=%2215%22>Pearl Claw Clip</text></svg>';"
             />
             <h3>Pearl Acetate Claw Clip</h3>
             <p>Smooth grip claw clip with pearl accents for effortless updos.</p>
@@ -435,11 +433,162 @@
             <img
               src="https://encrypted-tbn3.gstatic.com/licensed-image?q=tbn:ANd9GcRPTJWyLYp7_0eeoIgxLXAZYdxqml-pt1e99VPok8UI_IMPPq4cJDprcTce1xFY9t2Drr_CBSaqKOgn7xo"
               alt="Satin Silk Scrunchie Trio"
-              onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22180%22><rect width=%22300%22 height=%22180%22 fill=%22%23f7e7e2%22/><text x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%238f3f4e%22 font-family=%22sans-serif%22 font-size=%2215%22>Silk Scrunchie Trio</text></svg>';"
             />
             <h3>Satin Silk Scrunchie Trio</h3>
             <p>Crease-free silk scrunchies in soft blush, champagne, and cream.</p>
           </div>
           <div class="card-footer">
             <span class="price">&#8369;299</span>
-            <button type="button" class="add-btn" data
+            <button type="button" class="add-btn" data-name="Satin Silk Scrunchie Trio" data-price="299">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div>
+            <img
+              src="https://www.shopandi.com/cdn/shop/files/satin-ribbon-long-bow-clip-clips-448402.jpg?v=1741139412"
+              alt="Satin Ribbon Hair Bow"
+            />
+            <h3>Satin Ribbon Hair Bow</h3>
+            <p>Tailored satin bow clip for everyday wear and special occasions.</p>
+          </div>
+          <div class="card-footer">
+            <span class="price">&#8369;219</span>
+            <button type="button" class="add-btn" data-name="Satin Ribbon Hair Bow" data-price="219">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cart-area" class="cart-box">
+      <h2>Shopping Cart &amp; Checkout</h2>
+      <div id="cartList">
+        <p style="color: #6d595e; font-size: 14px;">Your cart is empty.</p>
+      </div>
+
+      <div class="total-row">
+        <span>Total</span>
+        <span id="cartTotal">&#8369;0</span>
+      </div>
+
+      <div class="checkout-grid">
+        <input type="text" id="fullNameInput" placeholder="Full Name" />
+        <input type="text" id="addressInput" placeholder="Delivery Address" />
+        <select id="paymentSelect">
+          <option value="Cash on Delivery">Cash on Delivery</option>
+          <option value="GCash">GCash</option>
+          <option value="Bank Transfer">Bank Transfer</option>
+        </select>
+        <button type="button" class="order-btn" id="submitOrderBtn">Checkout</button>
+      </div>
+
+      <div class="status-banner" id="statusBanner"></div>
+    </section>
+
+    <section id="about" class="about-grid">
+      <div class="about-card">
+        <h3>About Us</h3>
+        <p>Meiloura creates hair accessories focused on gentle hold, lightweight comfort, and timeless style.</p>
+      </div>
+      <div class="about-card" id="contact">
+        <h3>Contact</h3>
+        <p>Questions or custom orders? Email us at <strong>hello@meiloura.store</strong>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Meiloura. All rights reserved.
+  </footer>
+
+  <script>
+    const meilouraCart = [];
+
+    const cartListEl = document.getElementById("cartList");
+    const cartTotalEl = document.getElementById("cartTotal");
+    const cartCounterBtn = document.getElementById("cartCounterBtn");
+    const statusBanner = document.getElementById("statusBanner");
+
+    function showStatus(msg) {
+      statusBanner.textContent = msg;
+      statusBanner.style.display = "block";
+    }
+
+    function addToCart(name, price) {
+      const existing = meilouraCart.find(item => item.name === name);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        meilouraCart.push({ name: name, price: Number(price), qty: 1 });
+      }
+      renderCart();
+      showStatus(name + " added to your cart.");
+    }
+
+    function changeQty(index, delta) {
+      if (!meilouraCart[index]) return;
+      meilouraCart[index].qty += delta;
+      if (meilouraCart[index].qty <= 0) {
+        meilouraCart.splice(index, 1);
+      }
+      renderCart();
+    }
+
+    function renderCart() {
+      const itemCount = meilouraCart.reduce((acc, item) => acc + item.qty, 0);
+      const subtotal = meilouraCart.reduce((acc, item) => acc + item.price * item.qty, 0);
+
+      cartCounterBtn.textContent = "Cart (" + itemCount + ")";
+      cartTotalEl.textContent = "\u20B1" + subtotal.toLocaleString();
+
+      if (meilouraCart.length === 0) {
+        cartListEl.innerHTML = '<p style="color: #6d595e; font-size: 14px;">Your cart is empty.</p>';
+        return;
+      }
+
+      cartListEl.innerHTML = meilouraCart.map((item, idx) => `
+        <div class="cart-row">
+          <div>
+            <strong>${item.name}</strong><br />
+            <span style="font-size: 13px; color: #8f3f4e;">&#8369;${(item.price * item.qty).toLocaleString()}</span>
+          </div>
+          <div class="qty-group">
+            <button type="button" class="qty-btn" onclick="changeQty(${idx}, -1)">-</button>
+            <span>${item.qty}</span>
+            <button type="button" class="qty-btn" onclick="changeQty(${idx}, 1)">+</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".add-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        addToCart(btn.dataset.name, btn.dataset.price);
+      });
+    });
+
+    document.getElementById("submitOrderBtn").addEventListener("click", () => {
+      if (meilouraCart.length === 0) {
+        showStatus("Please add at least one item to your cart before checking out.");
+        return;
+      }
+
+      const name = document.getElementById("fullNameInput").value.trim();
+      const address = document.getElementById("addressInput").value.trim();
+      const payment = document.getElementById("paymentSelect").value;
+
+      if (!name || !address) {
+        showStatus("Please enter your full name and delivery address.");
+        return;
+      }
+
+      const totalPaid = cartTotalEl.textContent;
+      meilouraCart.length = 0;
+      document.getElementById("fullNameInput").value = "";
+      document.getElementById("addressInput").value = "";
+      renderCart();
+      showStatus("Order placed for " + name + " (" + payment + ") — Total: " + totalPaid + ". Thank you for shopping with Meiloura!");
+    });
+  </script>
+</body>
+</html>
