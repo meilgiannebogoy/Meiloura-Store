@@ -32,7 +32,7 @@
     }
 
     body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
@@ -68,7 +68,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(252, 247, 244, 0.92);
+      background-color: rgba(252, 247, 244, 0.94);
       backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
     }
@@ -125,7 +125,7 @@
     .cart-pill {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 6px;
       background-color: var(--surface);
       border: 1px solid var(--border);
       padding: 8px 16px;
@@ -410,4 +410,172 @@
         display: none;
       }
     }
-  </style
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    New Collection &bull; Prices in PHP (&#8369;)
+  </div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="logo">
+        <span class="logo-badge" aria-hidden="true">M</span>
+        <span class="logo-text">Meiloura</span>
+      </a>
+
+      <ul class="nav-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Products &amp; Services</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="cart-pill" id="cartBtn" type="button">
+        <span>Cart</span>
+        <span id="cartCount">(0)</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="hero-tag">Meiloura Hair Studio</span>
+        <h1>Effortless Beauty for Every Hair Day</h1>
+        <p>
+          Explore Meiloura's signature satin scrunchies, cellulose acetate claw clips, and bespoke bridal hair styling pieces crafted for comfort and hold.
+        </p>
+        <div class="btn-row">
+          <a href="#products" class="btn-main">Shop Collection</a>
+          <a href="#about" class="btn-ghost">Explore Meiloura</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-frame">
+          <img
+            src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ8qx3jVJ3Tso0VF2ddCLM5tZMuRRVBZ2ad-sH5cnpc2B2R0mv8S_rw1fCxiMPKzjS0ZAOVJy-fkDCL_OM"
+            alt="Bridal Ribbon Barrette styled on wavy hair"
+          />
+        </div>
+        <div class="hero-card-caption">
+          <strong>Rosette Satin Bow Set</strong>
+          <span>&#8369;219</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="section-title">
+        <h2>Products &amp; Services</h2>
+        <p>Thoughtful everyday pieces and gentle styling essentials.</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div>
+            <div class="thumb">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcSt0xcZVKVobJHC1WAvs5D3X6gu2wxr18FMTCrpek0v43ZLsu2AV8vRbZMlT3Fwqlj9Om4US4x6o36FtQ4"
+                alt="Pearl Acetate Claw Clip"
+              />
+            </div>
+            <h3 style="margin-top: 12px;">Pearl Acetate Claw Clip</h3>
+            <p>Smooth grip claw clip with lustrous faux pearl accents.</p>
+          </div>
+          <div class="card-bottom">
+            <span class="price">&#8369;249</span>
+            <button class="add-btn" type="button" onclick="addItem('Pearl Acetate Claw Clip', 249)">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="thumb">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcRff8VREQTcU2BOPOAr7tO9-yRxVHrHZ0CP9ZWEyR3tPDiUrqboNxjivLy-Ejw0Dba7HX16lpwehIuDNsw"
+                alt="Satin Silk Scrunchie Trio"
+              />
+            </div>
+            <h3 style="margin-top: 12px;">Satin Silk Scrunchie Trio</h3>
+            <p>Soft, crease-free scrunchies in blush, champagne, and cream.</p>
+          </div>
+          <div class="card-bottom">
+            <span class="price">&#8369;299</span>
+            <button class="add-btn" type="button" onclick="addItem('Satin Silk Scrunchie Trio', 299)">Add to Cart</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <div class="thumb">
+              <img
+                src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcQ8qx3jVJ3Tso0VF2ddCLM5tZMuRRVBZ2ad-sH5cnpc2B2R0mv8S_rw1fCxiMPKzjS0ZAOVJy-fkDCL_OM"
+                alt="Bridal Ribbon Barrette"
+              />
+            </div>
+            <h3 style="margin-top: 12px;">Bridal Ribbon Barrette</h3>
+            <p>Delicate satin bow clip for events, photoshoots, and daily wear.</p>
+          </div>
+          <div class="card-bottom">
+            <span class="price">&#8369;219</span>
+            <button class="add-btn" type="button" onclick="addItem('Bridal Ribbon Barrette', 219)">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="info-box">
+        <div class="info-item">
+          <h3>About Us</h3>
+          <p>Meiloura creates hair accessories focused on gentle hold, lightweight comfort, and timeless feminine style.</p>
+        </div>
+        <div class="info-item" id="contact">
+          <h3>Contact</h3>
+          <p>Questions about orders or custom bundle sets? Reach out at <strong>hello@meiloura.store</strong>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Meiloura. All rights reserved.
+  </footer>
+
+  <div class="notice" id="notice"></div>
+
+  <script>
+    let count = 0;
+    let total = 0;
+    const countEl = document.getElementById("cartCount");
+    const noticeEl = document.getElementById("notice");
+
+    function showNotice(text) {
+      noticeEl.textContent = text;
+      noticeEl.classList.add("show");
+      clearTimeout(window.noticeTimer);
+      window.noticeTimer = setTimeout(() => {
+        noticeEl.classList.remove("show");
+      }, 2200);
+    }
+
+    function addItem(name, price) {
+      count += 1;
+      total += price;
+      countEl.textContent = `(${count})`;
+      showNotice(`${name} added — Total: ₱${total.toLocaleString()}`);
+    }
+
+    document.getElementById("cartBtn").addEventListener("click", () => {
+      if (count === 0) {
+        showNotice("Your cart is empty.");
+      } else {
+        showNotice(`${count} item(s) in cart — Subtotal: ₱${total.toLocaleString()}`);
+      }
+    });
+  </script>
+</body>
+</html>
