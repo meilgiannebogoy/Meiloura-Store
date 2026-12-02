@@ -1,0 +1,283 @@
+/* Catalog Filter Tabs & Search */
+.catalog-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.filter-tabs,
+.matcher-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.filter-btn,
+.matcher-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: #ffffff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all var(--transition);
+}
+
+.filter-btn.active,
+.matcher-btn.active,
+.filter-btn:hover,
+.matcher-btn:hover {
+  background: var(--primary);
+  color: #ffffff;
+  border-color: var(--primary);
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="search"],
+select,
+textarea {
+  width: 100%;
+  padding: 0.72rem 0.95rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-family: inherit;
+  background: #ffffff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid rgba(158, 71, 100, 0.25);
+  border-color: var(--primary);
+}
+
+#productSearch {
+  max-width: 290px;
+}
+
+/* Forms & Payment Selection */
+.stacked-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.form-row,
+.inline-form {
+  display: flex;
+  gap: 0.8rem;
+}
+
+.payment-methods {
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.radio-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0.65rem;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.radio-card span {
+  display: flex;
+  flex-direction: column;
+}
+
+.radio-card small {
+  color: var(--text-muted);
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.grand-total {
+  font-size: 1.15rem;
+  color: var(--primary);
+  border-bottom: none;
+}
+
+/* Cash / QR Code Panel */
+.qr-box {
+  margin-top: 1.4rem;
+  padding: 1.2rem;
+  text-align: center;
+  background: #fff6f8;
+  border: 1.5px dashed var(--primary);
+  border-radius: var(--radius-md);
+}
+
+.qr-image {
+  margin: 0.9rem auto;
+  border: 6px solid #ffffff;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Slide-Over Shopping Bag Drawer */
+.drawer {
+  position: fixed;
+  top: 0;
+  right: -390px;
+  width: min(370px, 92vw);
+  height: 100vh;
+  background: #ffffff;
+  border-left: 1px solid var(--border-color);
+  box-shadow: -8px 0 28px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.28s ease;
+}
+
+.drawer.open {
+  right: 0;
+}
+
+.drawer-header,
+.drawer-footer {
+  padding: 1.1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.drawer-footer {
+  border-top: 1px solid var(--border-color);
+  border-bottom: none;
+  margin-top: auto;
+}
+
+.drawer-body {
+  padding: 1rem;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.cart-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--border-color);
+  gap: 0.6rem;
+}
+
+/* Floating AI Virtual Assistant */
+.chat-widget {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 1.25rem;
+  z-index: 950;
+}
+
+.chat-fab {
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 0.8rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(158, 71, 100, 0.35);
+}
+
+.chat-box {
+  width: min(340px, 90vw);
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.16);
+  overflow: hidden;
+  margin-bottom: 0.6rem;
+}
+
+.chat-header {
+  background: var(--primary);
+  color: #ffffff;
+  padding: 0.75rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.chat-messages {
+  height: 250px;
+  overflow-y: auto;
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  background: #fffbfa;
+}
+
+.msg {
+  padding: 0.6rem 0.85rem;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  max-width: 85%;
+}
+
+.msg.bot {
+  background: var(--bg-soft);
+  align-self: flex-start;
+}
+
+.msg.user {
+  background: var(--primary);
+  color: #ffffff;
+  align-self: flex-end;
+}
+
+.chat-input-form {
+  display: flex;
+  border-top: 1px solid var(--border-color);
+}
+
+.chat-input-form input {
+  border: none;
+  border-radius: 0;
+}
+
+.chat-input-form button {
+  background: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 0 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: inherit;
+}
+
+.form-status {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--primary);
+}

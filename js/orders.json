@@ -1,0 +1,30 @@
+[
+  {
+    "orderId": "ML-100201",
+    "customerName": "Camille Reyes",
+    "email": "camille.reyes@example.com",
+    "phone": "09175550192",
+    "address": "Unit 4B, Abreeza Residences, J.P. Laurel Ave, Bajada, Davao City",
+    "items": [
+      {
+        "id": "ML-001",
+        "name": "Pearl Velvet Claw Clip",
+        "category": "Claw Clips",
+        "price": 249.00,
+        "qty": 2
+      },
+      {
+        "id": "ML-002",
+        "name": "Mulberry Silk Oversized Scrunchie",
+        "category": "Scrunchies",
+        "price": 189.00,
+        "qty": 1
+      }
+    ],
+    "totalPHP": 687.00,
+    "paymentMethod": "XENDIT",
+    "referenceNo": "XND-99817263",
+    "status": "PAID_VERIFIED",
+    "createdAt": "2026-12-01T08:30:00.000Z"
+  }
+]

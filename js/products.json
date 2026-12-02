@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ML-001",
+    "name": "Pearl Velvet Claw Clip",
+    "category": "Claw Clips",
+    "price": 249.00,
+    "stock": 35,
+    "image": "https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600",
+    "description": "Hand-finished matte acetate claw clip inlaid with freshwater-style pearls. Strong grip for thick hair."
+  },
+  {
+    "id": "ML-002",
+    "name": "Mulberry Silk Oversized Scrunchie",
+    "category": "Scrunchies",
+    "price": 189.00,
+    "stock": 50,
+    "image": "https://images.unsplash.com/photo-1605733513597-a8f8341084e6?w=600",
+    "description": "100% pure mulberry silk scrunchie that prevents hair breakage, frizz, and creases."
+  },
+  {
+    "id": "ML-003",
+    "name": "Gilded Botanical Hair Pin Set",
+    "category": "Hair Pins",
+    "price": 320.00,
+    "stock": 20,
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600",
+    "description": "Set of 3 gold-plated floral hair pins ideal for bridal styling or everyday elegance."
+  },
+  {
+    "id": "ML-004",
+    "name": "Satin Knotted Headband",
+    "category": "Headbands",
+    "price": 299.00,
+    "stock": 25,
+    "image": "https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?w=600",
+    "description": "Padded champagne satin headband engineered for all-day comfort without behind-the-ear pressure."
+  }
+]
